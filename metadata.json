@@ -1,0 +1,6 @@
+{
+  "name": "Robat Compiler",
+  "description": "An interactive development environment, parser, and simulator for the .catrobat scripting language, complete with instant visualization and automated GitHub publishing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
